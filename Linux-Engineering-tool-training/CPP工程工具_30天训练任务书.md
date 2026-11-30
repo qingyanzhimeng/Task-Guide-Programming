@@ -34,114 +34,124 @@
 
 ### 今日学习知识
 
-- [ ] 理解预处理、编译、汇编、链接四个阶段
-- [ ] 理解 `.cpp`、`.h/.hpp`、`.o`、`.a`、`.so`、可执行文件之间的关系
-- [ ] 理解“编译错误”和“链接错误”的区别
-- [ ] 理解头文件声明与源文件定义的基本关系
-- [ ] 理解符号（symbol）在链接过程中的基本作用
+- [√] 理解预处理、编译、汇编、链接四个阶段
+- [√] 理解 `.cpp`、`.h/.hpp`、`.o`、`.a`、`.so`、可执行文件之间的关系
+- [√] 理解“编译错误”和“链接错误”的区别
+- [√] 理解头文件声明与源文件定义的基本关系
+- [√] 理解符号（symbol）在链接过程中的基本作用
 
 ### 今日实践任务
 
-- [ ] 手动执行 `g++ -c xxx.cpp -o xxx.o`
-- [ ] 手动把多个 `.o` 链接成一个 executable
-- [ ] 故意漏掉一个 `.o`，观察 `undefined reference`
-- [ ] 故意制造一个语法错误，观察编译错误
-- [ ] 使用 `nm` 简单查看一个 `.o` 中的符号
-- [ ] 给自己的服务器项目画出当前“源文件 → 目标文件 → 可执行文件”的关系
+- [ √] 手动执行 `g++ -c xxx.cpp -o xxx.o`
+- [ √] 手动把多个 `.o` 链接成一个 executable
+- [ √] 故意漏掉一个 `.o`，观察 `undefined reference`
+- [ √] 故意制造一个语法错误，观察编译错误
+- [ √] 使用 `nm` 简单查看一个 `.o` 中的符号
+- [ √] 给自己的服务器项目画出当前“源文件 → 目标文件 → 可执行文件”的关系
 
 ### 今日产出
 
-- [ ] 写一页笔记解释：compile / link / object file / static library / shared library
-- [ ] 能口头回答：为什么修改一个 `.cpp` 文件不应该导致整个工程全部重新编译
+- [ √] 写一页笔记解释：compile / link / object file / static library / shared library
+- [ √] 能口头回答：为什么修改一个 `.cpp` 文件不应该导致整个工程全部重新编译
 
 ### 今日完成
 
-- [ ] Day 1 完成
+- [ √] Day 1 完成
 
 ### 今日记录
 
 > 今天最不清楚的概念：
->
+>今天最不理解的概念还是.a与.so库中的内容,我知道.a里面是由.o等ELF文件构成的,但是.so中不是.o,而且.so是ELF文件.a不是ELF文件
 > 今天解决的问题：
->
+>今天梳理了从预处理,编译,汇编,链接等阶段,理解了.cpp .h 等文件的作用,理解了编译错误以及链接错误的区别,同时理解了-E -S -c 的作用,理解了.ii .s .o 文件的
+>包含的内容信息
 > 明天需要继续确认：
-
+>可以进行下一步的学习了
 ---
 
 ## Day 2｜Makefile 基础：做到能看懂现有工程
 
 ### 今日学习知识
 
-- [ ] 理解 Makefile 的 `target`
-- [ ] 理解 dependency / prerequisite
-- [ ] 理解 recipe
-- [ ] 理解变量，如 `CXX`、`CXXFLAGS`
-- [ ] 理解 `$@`、`$<`、`$^`
-- [ ] 理解增量构建为什么成立
-- [ ] 理解时间戳在 Make 构建中的作用
+- [ √] 理解 Makefile 的 `target`
+- [ √] 理解 dependency / prerequisite
+- [ √] 理解 recipe
+- [ √] 理解变量，如 `CXX`、`CXXFLAGS`
+- [ √] 理解 `$@`、`$<`、`$^`
+- [ √] 理解增量构建为什么成立
+- [ √] 理解时间戳在 Make 构建中的作用
 
 ### 今日实践任务
 
-- [ ] 为一个 2～3 个 `.cpp` 的小程序手写 Makefile
-- [ ] 修改其中一个源文件，观察只重编译相关目标
-- [ ] 执行 `make clean`
-- [ ] 阅读你当前服务器项目已有 Makefile
-- [ ] 给 Makefile 的每一条规则加注释，说明它做什么
+- [ √] 为一个 2～3 个 `.cpp` 的小程序手写 Makefile
+- [ √] 修改其中一个源文件，观察只重编译相关目标
+- [ √] 执行 `make clean`
+- [ √] 阅读你当前服务器项目已有 Makefile
+- [ √] 给 Makefile 的每一条规则加注释，说明它做什么
 
 ### 今日产出
 
-- [ ] 能独立解释现有 Makefile 的执行流程
-- [ ] 明白为什么后面要迁移到 CMake，而不是继续依赖 AI 生成 Makefile
+- [ √] 能独立解释现有 Makefile 的执行流程
+- [ √] 明白为什么后面要迁移到 CMake，而不是继续依赖 AI 生成 Makefile
 
 ### 今日完成
 
-- [ ] Day 2 完成
+- [ √] Day 2 完成
 
 ### 今日记录
 
 > Makefile 中今天最容易混淆的内容：
->
+>make其实也是一个进程程序,也是由bash 通过fork 以及 exec.. 创建的一个子进程,然后子进程拷贝一份父进程的文件描述符表,make这个程序本身也不解释recipe,它本身
+>只做项目的构建,以及变量的展开等,也需要通过fork exec 创建解释器来进行解释....
 > 今天第一次真正理解的内容：
-
+>理解了makefile的构建过程,以及了解了为什么说makefile是遵循增量构建的原则的原理
 ---
 
 ## Day 3｜CMake 入门：构建第一个 Server / Client
 
 ### 今日学习知识
 
-- [ ] 理解 CMake 是“构建系统生成器”，不是编译器
-- [ ] 理解 `cmake_minimum_required`
-- [ ] 理解 `project`
-- [ ] 理解 C++ 标准设置
-- [ ] 理解 `add_executable`
-- [ ] 理解 source tree 与 build tree 分离
-- [ ] 理解 out-of-source build
+- [ √] 理解 CMake 是“构建系统生成器”，不是编译器
+- [ √] 理解 `cmake_minimum_required`
+- [ √] 理解 `project`
+- [ √] 理解 C++ 标准设置
+- [ √] 理解 `add_executable`
+- [ √] 理解 source tree 与 build tree 分离
+- [ √] 理解 out-of-source build
 
 ### 今日实践任务
 
-- [ ] 删除对 AI 生成 Makefile 的依赖
-- [ ] 为 server 写第一个 `CMakeLists.txt`
-- [ ] 为 client 加入构建
-- [ ] 使用 `cmake -S . -B build`
-- [ ] 使用 `cmake --build build`
-- [ ] 删除 `build/` 后从零重新构建一次
+- [ √] 删除对 AI 生成 Makefile 的依赖
+- [ √] 为 server 写第一个 `CMakeLists.txt`
+- [ √] 为 client 加入构建
+- [ √] 使用 `cmake -S . -B build`
+- [ √] 使用 `cmake --build build`
+- [ √] 删除 `build/` 后从零重新构建一次
 
 ### 今日产出
 
-- [ ] `server` 可以通过 CMake 构建
-- [ ] `client` 可以通过 CMake 构建
-- [ ] 能解释 `-S` 与 `-B`
+- [ √] `server` 可以通过 CMake 构建
+- [ √] `client` 可以通过 CMake 构建
+- [ √] 能解释 `-S` 与 `-B`
 
 ### 今日完成
 
-- [ ] Day 3 完成
+- [ √] Day 3 完成
 
 ### 今日记录
 
 > CMake 报错及原因：
->
+>首先cmake也是一个程序,也是有版本的,不同版本的项目配置以及生成构建系统是有些差异的,所以要给出最小的版本支持,如果系统中没有cmake程序,需要安装
+>否则执行cmake命令的时候会报错
 > 今天学会的 CMake 命令：
-
+>project(项目名字 LANGUAGES 语言类型)
+>cmake_minimum_required配置至少支持的最小版本
+>add_executable()构建executable target
+>target_compile_features()给executable target 设置编译版本
+>find_package()找到对应的包
+>cmake -S . -B build  配置项目以及生成构建系统 -S就是源码目录 -B就是构建系统生成目录
+>cmake --build build 进行项目构建,后面的build就是构建系统生成的目录
+>今日最重要的理解就是要知道cmake是来干什么的,它是用来配置以及生成构建系统的,并不是编译器
 ---
 
 ## Day 4｜现代 CMake：从“文件列表”升级到“Target 思维”

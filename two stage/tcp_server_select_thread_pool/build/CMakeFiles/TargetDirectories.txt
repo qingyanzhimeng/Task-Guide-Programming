@@ -1,0 +1,3 @@
+/home/cmy/Task Guide Programming/two stage/tcp_server_select_thread_pool/build/CMakeFiles/tcp_server.dir
+/home/cmy/Task Guide Programming/two stage/tcp_server_select_thread_pool/build/CMakeFiles/edit_cache.dir
+/home/cmy/Task Guide Programming/two stage/tcp_server_select_thread_pool/build/CMakeFiles/rebuild_cache.dir

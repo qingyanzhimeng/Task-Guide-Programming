@@ -50,18 +50,9 @@ bool thread_pool::add_task(task _task)//添加任务
 }
 void thread_pool::stop_thread_pool()//停止线程池工作
 {
-    bool stop_status=false;
-    //防止多次执行停止
-    {
-        std::lock_guard<std::mutex> lg(this->_mutex);
-        if(!this->_stop)
-        {
-            //第一次停止线程池
-            stop_status=true;
-            this->_stop=true;//更新为停止
-        }
-    }
-    if(stop_status)
+    //防止多次调用这个停止的函数
+    bool stop_status=this->_stop.exchange(true);
+    if(!stop_status)
     {
         //通知所有的线程
         this->_con_var.notify_all();
@@ -75,7 +66,7 @@ void thread_pool::stop_thread_pool()//停止线程池工作
     }
     else
     {
-        std::cerr<<"Stop the operation from repeating"<<"\n";
+        std::cerr<<"Thread pool stop operation repeated execution"<<"\n";
     }
 }
 void thread_pool::working()//线程开始工作的入口函数

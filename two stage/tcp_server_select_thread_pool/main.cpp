@@ -62,7 +62,6 @@ int main(int argc,char* argv[])
             else
             {
                 throw std::logic_error("The port number entered by the user exceeds the legal range");
-                return 2;
             }
         }
         else
@@ -87,5 +86,6 @@ int main(int argc,char* argv[])
         }
         
     }
+    std::cout<<" "<<std::endl;
     return 0;
 }

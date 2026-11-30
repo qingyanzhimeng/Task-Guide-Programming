@@ -6,6 +6,7 @@
 #include <string>
 #include <queue>
 #include <mutex>
+#include <atomic>
 #include <condition_variable>
 //线程池,用来并发的执行任务的线程池
 
@@ -30,6 +31,6 @@ std::vector<std::thread> _worker;//线程容器
 task_queue _task_queue;//任务队列
 std::mutex _mutex;//互斥锁
 std::condition_variable _con_var;//条件变量
-bool _stop;//停止标识
+std::atomic<bool> _stop;//停止标识
 size_t _task_num;//任务队列的最大容量
 };
