@@ -1,0 +1,3 @@
+file(REMOVE_RECURSE
+  "libTCP_SERVER.a"
+)

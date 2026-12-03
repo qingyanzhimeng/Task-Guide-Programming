@@ -1,0 +1,2 @@
+/usr/bin/ar qc libTHREAD_POOL.a CMakeFiles/THREAD_POOL.dir/src/thread_pool.cpp.o
+/usr/bin/ranlib libTHREAD_POOL.a

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/tcp_client.dir/main.cpp.o -o tcp_client  ../tcp_client/libTCP_CLIENT.a

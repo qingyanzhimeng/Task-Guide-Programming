@@ -1,0 +1,2 @@
+/usr/bin/ar qc libTCP_CLIENT.a CMakeFiles/TCP_CLIENT.dir/src/tcp_client.cpp.o
+/usr/bin/ranlib libTCP_CLIENT.a

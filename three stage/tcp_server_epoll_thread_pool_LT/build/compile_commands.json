@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/build/main",
+  "command": "/usr/bin/c++  -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/tcp_server/include\" -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/thread_pool/include\" -std=gnu++17 -o CMakeFiles/tcp_server.dir/main.cpp.o -c \"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/main/main.cpp\"",
+  "file": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/main/main.cpp",
+  "output": "main/CMakeFiles/tcp_server.dir/main.cpp.o"
+},
+{
+  "directory": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/build/thread_pool",
+  "command": "/usr/bin/c++  -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/thread_pool/include\" -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/thread_pool/private\" -std=gnu++17 -o CMakeFiles/THREAD_POOL.dir/src/thread_pool.cpp.o -c \"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/thread_pool/src/thread_pool.cpp\"",
+  "file": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/thread_pool/src/thread_pool.cpp",
+  "output": "thread_pool/CMakeFiles/THREAD_POOL.dir/src/thread_pool.cpp.o"
+},
+{
+  "directory": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/build/tcp_server",
+  "command": "/usr/bin/c++  -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/tcp_server/include\" -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/thread_pool/include\" -std=gnu++17 -o CMakeFiles/TCP_SERVER.dir/src/tcp_server.cpp.o -c \"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/tcp_server/src/tcp_server.cpp\"",
+  "file": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool/tcp_server/src/tcp_server.cpp",
+  "output": "tcp_server/CMakeFiles/TCP_SERVER.dir/src/tcp_server.cpp.o"
+}
+]
