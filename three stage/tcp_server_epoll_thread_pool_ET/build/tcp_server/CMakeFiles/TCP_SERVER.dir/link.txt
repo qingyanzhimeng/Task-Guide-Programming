@@ -1,0 +1,2 @@
+/usr/bin/ar qc libTCP_SERVER.a CMakeFiles/TCP_SERVER.dir/src/tcp_server.cpp.o
+/usr/bin/ranlib libTCP_SERVER.a
