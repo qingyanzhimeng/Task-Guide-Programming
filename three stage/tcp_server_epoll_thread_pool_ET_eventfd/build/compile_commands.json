@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/build/main",
+  "command": "/usr/bin/g++  -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/tcp_server/include\" -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/thread_pool/include\" -g -std=gnu++17 -o CMakeFiles/tcp_server.dir/main.cpp.o -c \"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/main/main.cpp\"",
+  "file": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/main/main.cpp",
+  "output": "main/CMakeFiles/tcp_server.dir/main.cpp.o"
+},
+{
+  "directory": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/build/thread_pool",
+  "command": "/usr/bin/g++  -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/thread_pool/include\" -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/thread_pool/private\" -g -std=gnu++17 -o CMakeFiles/THREAD_POOL.dir/src/thread_pool.cpp.o -c \"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/thread_pool/src/thread_pool.cpp\"",
+  "file": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/thread_pool/src/thread_pool.cpp",
+  "output": "thread_pool/CMakeFiles/THREAD_POOL.dir/src/thread_pool.cpp.o"
+},
+{
+  "directory": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/build/tcp_server",
+  "command": "/usr/bin/g++  -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/tcp_server/include\" -I\"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/thread_pool/include\" -g -std=gnu++17 -o CMakeFiles/TCP_SERVER.dir/src/tcp_server.cpp.o -c \"/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/tcp_server/src/tcp_server.cpp\"",
+  "file": "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/tcp_server/src/tcp_server.cpp",
+  "output": "tcp_server/CMakeFiles/TCP_SERVER.dir/src/tcp_server.cpp.o"
+}
+]

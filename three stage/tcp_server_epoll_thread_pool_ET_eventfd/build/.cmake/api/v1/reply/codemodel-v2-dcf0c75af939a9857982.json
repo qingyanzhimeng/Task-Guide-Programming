@@ -1,0 +1,142 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						4
+					],
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "main",
+					"jsonFile" : "directory-main-Debug-c59558c0a3fb20727b44.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "main",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "thread_pool",
+					"childIndexes" : 
+					[
+						3
+					],
+					"jsonFile" : "directory-thread_pool-Debug-2af48568350547e00314.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "thread_pool",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "thread_pool/private",
+					"jsonFile" : "directory-thread_pool.private-Debug-478468ea945476ff7049.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 0,
+					"source" : "thread_pool/private"
+				},
+				{
+					"build" : "tcp_server",
+					"jsonFile" : "directory-tcp_server-Debug-f72e64aef7be20421bb5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tcp_server",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					],
+					"name" : "tcp_server_epoll_thread_pool_ET_eventfd",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 4,
+					"id" : "TCP_SERVER::@6ffa815abc7a484b06e8",
+					"jsonFile" : "target-TCP_SERVER-Debug-abac56a3fce0467d734e.json",
+					"name" : "TCP_SERVER",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "THREAD_POOL::@660febec2b18077639e4",
+					"jsonFile" : "target-THREAD_POOL-Debug-c16cff4e891a6a8d5160.json",
+					"name" : "THREAD_POOL",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "tcp_server::@15c4a824ab2728a3f5e7",
+					"jsonFile" : "target-tcp_server-Debug-173eca1bbb8883e7114c.json",
+					"name" : "tcp_server",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd/build",
+		"source" : "/home/cmy/Task Guide Programming/three stage/tcp_server_epoll_thread_pool_ET_eventfd"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

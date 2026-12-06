@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/tcp_server.dir/main.cpp.o -o tcp_server  ../tcp_server/libTCP_SERVER.a ../thread_pool/libTHREAD_POOL.a
